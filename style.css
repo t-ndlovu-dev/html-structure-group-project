@@ -1,0 +1,138 @@
+/* ============================================================
+   GROUP PROJECT: HTML STRUCTURE DEMO
+   Shared external stylesheet.
+   Reviewed by all 7 group members.
+   This single file styles both practical-demo.html and headings-deep-dive.html.
+   Keeping CSS in a separate file means we can change the design of every page
+   without touching the HTML. That's separation of concerns – a core principle
+   of professional web development.
+   ============================================================ */
+
+/* Base page setup */
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    max-width: 850px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    background: #f5f7fa;
+    color: #1e293b;
+    line-height: 1.7;
+    scroll-behavior: smooth;
+}
+
+/* Headings – blue with a bottom border for clear visual hierarchy */
+h2 {
+    border-bottom: 3px solid #0366d6;
+    padding-bottom: 0.5rem;
+    margin-top: 2.5rem;
+    color: #0366d6;
+}
+
+h3 {
+    color: #333;
+}
+
+/* Horizontal rule – softer dashed line */
+hr {
+    border: none;
+    border-top: 2px dashed #ccc;
+    margin: 2.5rem 0;
+}
+
+/* Paragraph spacing */
+p {
+    margin: 0.8rem 0;
+}
+
+/* Inline code styling */
+code {
+    background: #e8e8e8;
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+    font-size: 0.95em;
+    color: #d6336c;
+}
+
+/* Semantic element styling – each gets its own background and shadow */
+header, main, section, article, aside, footer {
+    border-radius: 10px;
+    padding: 1rem 1.5rem;
+    margin: 1.5rem 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+header  { background: #e3f2fd; }
+main    { background: #fff; }
+section { background: #f0f4ff; }
+article { background: #fff9e6; }
+aside   { background: #fce4ec; }
+footer  {
+    background: #263238;
+    color: white;
+    text-align: center;
+}
+
+/* Navigation – Flexbox */
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0;
+}
+
+nav a {
+    color: #0366d6;
+    text-decoration: none;
+    font-weight: 600;
+    margin-right: 1rem;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #0246a2;
+    text-decoration: underline;
+}
+
+/* Highlighted text */
+mark {
+    background: #ffe082;
+    padding: 0.1rem 0.3rem;
+    border-radius: 3px;
+}
+
+/* Preformatted code block – dark terminal look */
+pre {
+    background: #2d2d2d;
+    color: #f8f8f2;
+    padding: 1rem;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+pre code {
+    background: none;
+    color: inherit;
+    font-size: 0.9rem;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    body {
+        margin: 1rem auto;
+    }
+    h2 {
+        font-size: 1.4rem;
+    }
+}
+
+/* Print styles */
+@media print {
+    nav {
+        display: none;
+    }
+    body {
+        color: #000;
+        background: #fff;
+    }
+}

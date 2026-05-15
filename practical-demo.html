@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Structure Demo – Group Presentation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- =========================================================
+         HEADINGS & PARAGRAPHS
+         =========================================================
+         Headings create a document outline. Think of them as the
+         table of contents in a textbook. <h1> is the book title,
+         <h2> is a chapter, <h3> is a sub‑section, and so on down
+         to <h6>. Search engines use this hierarchy. Screen readers
+         let users jump between headings.
+
+         Real‑world example: BBC News – main headline <h1>,
+         category titles <h2>, story titles <h3>. -->
+    <h1>Main Heading (h1)</h1>
+    <h2>Subheading (h2)</h2>
+    <h3>Smaller Subheading (h3)</h3>
+
+    <!-- Paragraphs – every block of text in a <p>. Browsers auto
+         add space. Never use <br> for spacing. -->
+    <p>This is a paragraph. The browser automatically adds space before and after every paragraph. Paragraphs are the basic building blocks of text on the web.</p>
+    <p>This is another paragraph. Notice the gap between this and the one above. That's default HTML behaviour – no CSS required.</p>
+
+    <hr>
+
+    <!-- =========================================================
+         BOLD, ITALIC & EMPHASIS
+         =========================================================
+         <b> and <i> are presentational.
+         <strong> and <em> are semantic.
+         Screen readers treat them differently. -->
+    <h2>Bold, Italic &amp; Emphasis</h2>
+
+    <p><b>Bold text (b tag)</b> – presentational only. Use when you just want visual boldness with no extra meaning.</p>
+    <p><strong>Strong text (strong tag)</strong> – semantic, conveys importance. Screen readers will emphasize this differently.</p>
+    <p><i>Italic text (i tag)</i> – presentational only. Use for book titles or foreign words that are conventionally italicised but not emphasised.</p>
+    <p><em>Emphasized text (em tag)</em> – semantic, conveys stress or emphasis. A screen reader will actually change its tone for this.</p>
+    <p>Combined: <strong><em>Both strong and emphasised.</em></strong> This would be read with extra stress by assistive technologies.</p>
+
+    <hr>
+
+    <!-- =========================================================
+         STRUCTURAL & SEMANTIC MARKUP
+         =========================================================
+         Before HTML5: <div> for everything. No meaning.
+         Now: <header>, <nav>, <main>, <section>, <article>,
+         <aside>, <footer> – each says what it is.
+
+         House analogy: header=front door, nav=hallway, main=living
+         room, section=dining area, article=framed photo, aside=side
+         table, footer=back door.
+
+         Real‑world: GitHub uses semantic HTML. -->
+    <h2>Structural &amp; Semantic Markup</h2>
+
+    <header>
+        <h3>&lt;header&gt; – The top section of the page</h3>
+        <nav>
+            <a href="#headings">Headings</a> |
+            <a href="#text">Text</a> |
+            <a href="#lists">Lists</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h4>&lt;section&gt; – Thematic grouping of content</h4>
+            <p>Sections group related content together. They help break the page into logical chunks that search engines understand.</p>
+        </section>
+        <article>
+            <h4>&lt;article&gt; – Independent, reusable content</h4>
+            <p>Articles are self-contained pieces of content. If you could syndicate it via RSS, it belongs in an <code>&lt;article&gt;</code> tag.</p>
+        </article>
+        <aside>
+            <h4>&lt;aside&gt; – Tangential content</h4>
+            <p>Side content, like a sidebar, pull quote, or advertisement. It's related but not essential to the main content.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Group Project – All rights reserved.</p>
+    </footer>
+
+    <hr>
+
+    <!-- =========================================================
+         OTHER TEXT FORMATTING TAGS
+         =========================================================
+         <br>, <mark>, <small>, <del>/<ins>, <sub>/<sup>, <pre><code> -->
+    <h2>Other Text Formatting Tags</h2>
+
+    <p>Line break:<br>This appears on a new line after a <code>&lt;br&gt;</code> tag. Notice how it just wraps the text without creating a new paragraph block.</p>
+    <p><mark>Highlighted text</mark> using the <code>&lt;mark&gt;</code> tag – ideal for drawing attention to a specific part of a sentence.</p>
+    <p><small>Small print</small> using the <code>&lt;small&gt;</code> tag – commonly used for legal disclaimers or side comments.</p>
+    <p>I prefer <del>old version</del> <ins>new version</ins>. This shows an edit – the old text is struck through and the new text is underlined.</p>
+    <p>Water is H<sub>2</sub>O. Einstein's equation: E = mc<sup>2</sup>. Subscript and superscript keep the mathematical meaning intact.</p>
+    <pre><code>// Preformatted code block – preserves all spacing and indentation
+function greet(name) {
+    return "Hello, " + name;
+}</code></pre>
+
+    <hr>
+
+    <!-- =========================================================
+         LISTS
+         =========================================================
+         <ul>, <ol>, nested. Navigation menus are <ul> under the hood. -->
+    <h2>Lists – Organising Information</h2>
+
+    <h3>Unordered List (bulleted)</h3>
+    <ul>
+        <li>HTML – the structure</li>
+        <li>CSS – the presentation</li>
+        <li>JavaScript – the behaviour</li>
+    </ul>
+
+    <h3>Ordered List (numbered)</h3>
+    <ol>
+        <li>Turn on the computer</li>
+        <li>Open a text editor</li>
+        <li>Start coding</li>
+    </ol>
+
+    <h3>Nested List – Hierarchical Information</h3>
+    <ul>
+        <li>Frontend
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+            </ul>
+        </li>
+        <li>Backend
+            <ul>
+                <li>PHP</li>
+                <li>MySQL</li>
+            </ul>
+        </li>
+    </ul>
+
+    <hr>
+
+    <!-- =========================================================
+         LINKS
+         =========================================================
+         Absolute, relative, anchor, mailto. The web is made of links. -->
+    <h2>Links – Connecting Pages</h2>
+
+    <p>External link: <a href="https://www.w3schools.com" target="_blank" rel="noopener noreferrer">W3Schools</a> (opens in a new tab). This is an absolute URL.</p>
+    <p>Internal relative link: <a href="headings-deep-dive.html">Headings Deep Dive page</a> – this links to another page in our group project using a relative URL.</p>
+    <p>Internal anchor link: <a href="#headings">Jump back to Headings section</a>. The <code>#headings</code> points to the element with <code>id="headings"</code>.</p>
+    <p>Email link: <a href="mailto:your.email@example.com">Send us an email</a>. This uses the <code>mailto:</code> protocol to open the user's email client.</p>
+
+</body>
+</html>

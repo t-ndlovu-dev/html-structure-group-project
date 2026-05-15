@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Headings & Paragraphs – Deep Dive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Headings &amp; Paragraphs: A Deeper Look</h1>
+
+    <!-- This page was prepared by Member 2 as part of our group project. -->
+
+    <h2>Why Headings Matter (Beyond "Big Text")</h2>
+    <p>Headings create a <strong>document outline</strong>. Search engines use this outline to understand page structure and rank content. Screen readers use it to let users jump between sections. A page without a proper heading hierarchy is like a textbook with no table of contents and no chapter titles.</p>
+
+    <h3>Real-World Example: BBC News</h3>
+    <p>On the BBC homepage, the main headline of the day is an <code>&lt;h1&gt;</code>. Category titles like "Sport" and "Politics" are <code>&lt;h2&gt;</code> elements. Individual story titles are <code>&lt;h3&gt;</code>. This three‑level hierarchy helps everyone – sighted readers, screen reader users, and search engine crawlers.</p>
+
+    <h3>The "No Skipping" Rule</h3>
+    <p>Never skip heading levels. Don't go from <code>&lt;h1&gt;</code> directly to <code>&lt;h3&gt;</code>. This breaks the document outline and confuses assistive technology. Always follow the natural hierarchy: h1 → h2 → h3 → h4.</p>
+
+    <h2>Paragraphs: The Unsung Heroes of Readability</h2>
+    <p>Every block of running text should be wrapped in a <code>&lt;p&gt;</code> tag. Browsers automatically add margin above and below each paragraph – this is part of the browser's built‑in "user agent stylesheet". We don't need to write CSS to get readable spacing; HTML provides it by default.</p>
+
+    <p>A common beginner mistake is using <code>&lt;br&gt;</code> tags to create space between paragraphs. This is wrong because the line break is not part of the content's meaning – it's purely for layout. Layout belongs in CSS. Structure belongs in HTML. Keeping them separate is called "separation of concerns".</p>
+
+    <h2>Headings vs. Styled Text: Don't Confuse Them</h2>
+    <p>A heading tag (<code>&lt;h1&gt;</code>–<code>&lt;h6&gt;</code>) says "this is a title or section heading". It carries semantic meaning. If you just want big, bold text that isn't actually a heading, use a <code>&lt;p&gt;</code> tag and style it with CSS. Using headings purely for visual effect undermines accessibility and SEO.</p>
+
+    <p><a href="practical-demo.html">← Back to Main Demo</a></p>
+
+    <footer>
+        <p>&copy; 2026 Group Project. This page was researched and built by Member 2 (Headings & Paragraphs).</p>
+    </footer>
+
+</body>
+</html>
